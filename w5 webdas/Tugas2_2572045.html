@@ -1,0 +1,156 @@
+<!--2572045-Yosia Krisanusama-->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductCard - 2572045</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #F5F6FA;
+        }
+        .pembungkus {
+            display: flex;
+            justify-content: center;
+            padding: 50px 0;
+        }
+        .kartu-produk {
+            position: relative;
+            width: 260px;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+        }
+        .kotak-gambar {
+            position: relative;
+            width: 100%;
+            height: 180px;
+            background-color: #E8F0FE;
+        }
+        .ikon-produk {
+            font-size: 60px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .label-diskon {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: #E63946;
+            color: white;
+            font-size: 12px;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .label-baru {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background-color: #3B5BDB;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .badge-terjual {
+            position: absolute;
+            bottom: 10px;
+            left: 12px;
+            background-color: gray;
+            color: white;
+            font-size: 11px;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .info-produk {
+            padding: 20px;
+        }
+        .nama-produk {
+            color: #1A1A2E;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .baris-harga {
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .harga-diskon {
+            float: left;
+            font-size: 20px;
+            font-weight: 700;
+            color: #E63946;
+        }
+        .harga-asli {
+            float: left;
+            margin-left: 8px;
+            font-size: 14px;
+            color: #AAAAAA;
+            text-decoration: line-through;
+        }
+        .baris-rating {
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+        .bintang {
+            float: left;
+            color: #F59E0B;
+        }
+        .jumlah-ulasan {
+            float: left;
+            margin-left: 6px;
+            color: #AAAAAA;
+            font-size: 14px;
+        }
+        .tombol-keranjang {
+            width: 100%;
+            background-color: #3B5BDB;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="pembungkus">
+        <div class="kartu-produk">
+            <div class="kotak-gambar">
+                <span class="ikon-produk">&#127911;</span>
+                <div class="label-diskon">-30%</div>
+                <div class="label-baru">Baru</div>
+                <div class="badge-terjual">&#128722; 1.2rb terjual</div>
+            </div>
+            <div class="info-produk">
+                <div class="nama-produk">Nama Produk</div>
+                <div class="baris-harga">
+                    <span class="harga-diskon">Rp 349.000</span>
+                    <span class="harga-asli">Rp 499.000</span>
+                </div>
+                <div class="baris-rating">
+                    <span class="bintang">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                    <span class="jumlah-ulasan">(128 ulasan)</span>
+                </div>
+                <button class="tombol-keranjang">+ Tambah ke Keranjang</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
